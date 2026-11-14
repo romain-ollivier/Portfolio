@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0e11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Romain Ollivier | IT Support & Software Integration Engineer">
+<meta property="og:description" content="An interactive portfolio: real engineering experience, production systems, digital transformation and the story behind the work.">
+<meta property="og:locale" content="en_US">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/intro-tactical-terminal.png" as="image" type="image/webp">
+<meta name="description" content="Romain Ollivier — engineering, systems, data and the journey in between. An interactive portfolio with experience details, technologies and real-world examples.">
+<title>Romain Ollivier · A digital journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/foundation.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/intro-refinements.css">
+</head>
+<body>
+<div class="noise" aria-hidden="true"></div>
+<div class="intro" id="intro" role="region" aria-label="Portfolio introduction">
+  <div class="scene-label" data-t="sceneLabel">AN INTERACTIVE PORTFOLIO / 2026</div><div class="scene-lamp" aria-hidden="true"></div>
+  <div class="monitor-wrap" id="monitorWrap"><div class="monitor"><div class="screen">
+    <div class="screen-grid"></div><div class="screen-orbit"></div>
+    <span class="screen-corner tl">RO. / PORTFOLIO</span><span class="screen-corner tr" data-t="screenDigital">DIGITAL / 001</span><span class="screen-corner bl" data-t="screenIdea">IDEA → SYSTEM → IMPACT</span><span class="screen-corner br" data-t="screenEst">EST. 2026</span>
+    <div class="screen-content"><span class="welcome-tag" data-t="welcomeTag">A STORY WORTH EXPLORING</span><h1 class="screen-title" data-t-html="welcomeTitle">Welcome to my<br><em>digital journey.</em></h1><p class="screen-by" data-t="welcomeBy">— By Romain Ollivier</p><button type="button" class="enter-button" id="enter" data-t-html="enterButton">ENTER THE EXPERIENCE <span>↗</span></button></div>
+  </div></div><div class="monitor-stand" aria-hidden="true"></div></div>
+  <div class="desk" aria-hidden="true"></div><div class="coffee" aria-hidden="true"></div>
+</div>
+<div id="app">
+  <header class="site-header">
+    <a href="#home" class="logo" data-page-link="home" aria-label="Home">R<span>/</span>O <small data-t-html="logoSubtitle">ENGINEERING<br>PORTFOLIO</small></a>
+    <nav class="header-nav" aria-label="Main navigation"><a class="nav-link active" data-page-link="home" href="#home" data-t="navHome">Home</a><a class="nav-link" data-page-link="journey" href="#journey" data-t="navJourney">Explore my work</a><a class="nav-link" data-page-link="about" href="#about" data-t="navAbout">Get to know me</a></nav>
+    <div class="header-right"><button class="replay" id="replay" type="button" data-t="replay">↺ Replay intro</button><button class="lang" id="lang" type="button" aria-label="Switch language"><strong>EN</strong> / FR</button></div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a class="nav-link active" data-page-link="home" href="#home" data-t="navHome">Home</a><a class="nav-link" data-page-link="journey" href="#journey" data-t="navJourney">Explore my work</a><a class="nav-link" data-page-link="about" href="#about" data-t="navAbout">Get to know me</a></nav>
+  <main>
+  <section class="view active" id="view-home" aria-labelledby="homeTitle">
+    <div class="shell home-hero">
+      <div><div class="eyebrow" data-t="homeEyebrow">ENGINEER · SYSTEMS THINKER · CURIOUS MIND</div><h1 id="homeTitle" data-t-html="homeTitle">Engineering<br>the <span class="line-two">next chapter.</span></h1><p class="home-role" data-t="homeRole">IT Support &amp; Software Integration Engineer</p><p class="home-desc" data-t="homeIntro">Hi, my name is Romain. Nice to meet you! I enjoy untangling complex systems, building digital tools to help businesses and connecting technical thinking to real-world problems. This is more than a résumé — it's the story behind the work.</p><div class="home-buttons"><a class="button" href="#journey" data-page-link="journey"><span data-t="exploreButton">Explore my work</span><span class="arrow">↗</span></a><a class="button secondary" href="#about" data-page-link="about"><span data-t="knowButton">Get to know me</span><span class="arrow">↗</span></a></div><div class="home-note"><span class="small-line"></span><span data-t="homeNote">FROM PARIS TO SINGAPORE · ALWAYS LEARNING</span></div></div>
+      <div class="system-card" aria-label="Interactive engineering domains">
+        <div class="system-top"><span data-t="systemMapLabel">01 / SYSTEMS MAP</span><span class="status" data-t="systemHint">SELECT A SYSTEM TO EXPLORE</span></div>
+        <div class="radar-visual" aria-label="Choose a field to see my experience">
+          <div class="orbital"></div><div class="orbital inner"></div><div class="node-core">RO<span style="color:#62854b">.</span></div>
+          <button class="system-node selected" data-system="production" data-t="systemSupportTitle" type="button" aria-pressed="true">SUPPORT &amp; PRODUCTION</button>
+          <button class="system-node" data-system="data" data-t="systemDataTitle" type="button" aria-pressed="false">DATA &amp; AUTOMATION</button>
+          <button class="system-node" data-system="cloud" data-t="systemCloudTitle" type="button" aria-pressed="false">CLOUD &amp; NETWORK</button>
+          <button class="system-node" data-system="consulting" data-t="systemConsultingTitle" type="button" aria-pressed="false">IT PROJECT &amp; CONSULTING</button>
+        </div>
+        <div class="system-detail" id="systemDetail" role="status" aria-live="polite" aria-atomic="true">
+          <span class="system-detail-kicker" data-t="systemDetailLabel">MY EXPERIENCE / 01</span>
+          <h2 id="systemDetailTitle">SUPPORT &amp; PRODUCTION</h2>
+          <p id="systemDetailText">I have two years of experience supporting the daily operation of critical banking applications.</p>
+        </div>
+      </div>
+    </div>
+    <div class="home-bottom"><a href="#journey" data-page-link="journey" class="teaser"><div><div class="outline-label" data-t="teaserWorkLabel">01 / WORK & EVOLUTION</div><h3 data-t="teaserJourney">Four chapters. One journey.</h3><p data-t="teaserJourneySub">Discover the experiences that shaped my work.</p></div><span class="teaser-arrow">↗</span></a><a href="#about" data-page-link="about" class="teaser"><div><div class="outline-label" data-t="teaserAboutLabel">02 / BEYOND THE CV</div><h3 data-t="teaserAbout">Two worlds that drive me.</h3><p data-t="teaserAboutSub">Technology, curiosity and a love for Asia.</p></div><span class="teaser-arrow">↗</span></a></div>
+  </section>
+  <section class="view" id="view-journey" aria-labelledby="journeyTitle">
+    <div class="shell"><div class="page-intro"><div><div class="eyebrow" data-t="journeyEyebrow">EXPLORE MY WORK / THE FOUR CHAPTERS</div><h1 id="journeyTitle" data-t-html="journeyTitle">Every great system<br>has a <span class="accent">backstory.</span></h1></div><div class="journey-lead"><p data-t="journeyIntro">From my first lines of code to the challenge of production systems — and everything I hope to build next. Open each chapter to explore.</p><a class="journey-shortcut" id="jumpProfessional" href="#professional-experience"><span data-t="journeyShortcut">Go straight to my professional experience</span><span aria-hidden="true">↘</span></a></div></div>
+    <div class="timeline-heading"><span data-t="timelineLeft">SCROLL TO FOLLOW THE STORY</span><span data-t="timelineBeyond">2016 — BEYOND</span></div>
+    <div class="chapter-list">
+      <article class="chapter open"><div class="chapter-head"><button class="chapter-toggle" aria-expanded="true" type="button"><span class="chapter-date">2016 — 2021</span><span class="chapter-text"><span class="chapter-index" data-t="chapter1Index">CHAPTER 01 / THE ORIGIN</span><h2 class="chapter-name" data-t="chapter1">Where it all begins.</h2><span class="chapter-caption" data-t="chapter1Sub">ISEP Engineering School · Paris</span></span><span class="chapter-icon">+</span></button></div><div class="chapter-content"><div class="chapter-content-inner"><div class="chapter-detail experience-chapter education-section">
+  <article class="exp-card education-card">
+   <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">01</span> / <span data-t="eduDegreeType">ENGINEERING DEGREE</span></span><span class="exp-period" data-t="eduPeriod">SEP 2016 – NOV 2021</span></div>
+    <div class="exp-identity"><div><span class="exp-company">ISEP · Institut Supérieur d’Électronique de Paris</span><h3 data-t="eduTitle">Engineering Degree — Data Intelligence</h3></div><span class="exp-location">⌁ Paris · France</span></div></div>
+   <div class="exp-body edu-body"><div class="edu-main"><p class="exp-context" data-t="eduContext">Five years of engineering studies, beginning with two years of intensive preparatory classes, then a broad hardware-and-software curriculum and a specialization in Data Intelligence. I learned to connect technical depth with business and management perspectives.</p>
+    <div class="exp-section-label" data-t="eduFoundationLabel">ACADEMIC JOURNEY</div>
+    <ul class="exp-missions"><li data-t="eduMission0">Two-year preparatory cycle covering mathematics, physics and engineering fundamentals.</li><li data-t="eduMission1">Broad engineering coursework in hardware and software, networks, cybersecurity and web development.</li><li data-t="eduMission2">Specialization in Data Intelligence: applied statistics, machine learning, big data, databases and data visualization.</li><li data-t="eduMission3">Business-oriented coursework in management, finance, entrepreneurship and international market studies.</li></ul>
+    <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Python</span><span class="exp-pill">SQL</span><span class="exp-pill">Pandas / NumPy</span><span class="exp-pill">Scikit-Learn</span><span class="exp-pill">TensorFlow</span><span class="exp-pill">Power BI</span><span class="exp-pill">Java / Web</span><span class="exp-pill">Big Data</span></div>
+   </div><div class="edu-courses"><span class="edu-headline" data-t="eduFocusLabel">FROM FOUNDATIONS TO SPECIALIZATION</span>
+    <div class="edu-course"><span class="edu-course-number" data-t="coursePrepIndex">01 / 02 YEARS</span><h4 data-t="eduPrepTitle">Preparatory Classes</h4><p data-t="eduPrepDesc">Mathematics, physics and the analytical discipline that underpins engineering.</p></div>
+    <div class="edu-course"><span class="edu-course-number" data-t="courseCoreIndex">02 / CORE</span><h4 data-t="eduCoreTitle">Engineering Fundamentals</h4><p data-t="eduCoreDesc">Hardware, software, networking, security, web technologies and systems thinking.</p></div>
+    <div class="edu-course"><span class="edu-course-number" data-t="courseMajorIndex">03 / MAJOR</span><h4 data-t="eduMajorTitle">Data Intelligence</h4><p data-t="eduMajorDesc">Statistics, ML, big data, databases, visualization and correlation analysis.</p></div>
+    <div class="edu-course"><span class="edu-course-number" data-t="courseBusinessIndex">04 / BUSINESS</span><h4 data-t="eduBusinessTitle">Beyond Engineering</h4><p data-t="eduBusinessDesc">Management, finance, entrepreneurship and business development in Asia.</p></div>
+   </div></div>
+   
+  </article></div></div></div></article>
+      <article class="chapter"><div class="chapter-head"><button class="chapter-toggle" aria-expanded="false" type="button"><span class="chapter-date">2020 — 2021</span><span class="chapter-text"><span class="chapter-index" data-t="chapter2Index">CHAPTER 02 / FIRST MISSIONS</span><h2 class="chapter-name" data-t="chapter2">First steps into the real world.</h2><span class="chapter-caption" data-t="chapter2Sub">Internships · Learning on real projects</span></span><span class="chapter-icon">+</span></button></div><div class="chapter-content"><div class="chapter-content-inner"><div class="chapter-detail experience-chapter"><p class="experience-chapter-intro" data-t="new_chapter2Desc">Internships gave me a chance to turn engineering theory into tools used by real people. Explore the missions and technologies behind each one.</p><div class="experience-grid"><article class="exp-card" id="experience-socgen">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">01</span> / <span data-t="expInternTag">INTERNSHIP</span></span><span class="exp-period" data-t="exp_socgen_period">MAY – NOV 2021</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Société Générale</span><h3 data-t="exp_socgen_role">Power BI Developer</h3></div><span class="exp-location">⌁ La Défense · France</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_socgen_context">I joined an IT infrastructure cost-reporting project, developing a Power BI solution for internal stakeholders and taking it through data integration, delivery and user adoption.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_socgen_mission0">Gathered functional requirements and mapped IT infrastructure cost data before designing the reports.</li><li data-t="exp_socgen_mission1">Developed and structured Power BI dashboards using data from APIs and CSV files.</li><li data-t="exp_socgen_mission2">Managed access rights, workspaces and permissions through Power BI Service.</li><li data-t="exp_socgen_mission3">Prepared functional specifications, data-model diagrams and maintenance documentation.</li><li data-t="exp_socgen_mission4">Presented the reports and ran training sessions for internal users.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Power BI</span><span class="exp-pill">Power BI Service</span><span class="exp-pill">REST APIs</span><span class="exp-pill">CSV</span><span class="exp-pill" data-t="techTerm_0">Data modelling</span><span class="exp-pill" data-t="techTerm_1">User training</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_socgen_casetitle">Presenting a BI product to more than 50 stakeholders</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_socgen_casecontext">The dashboard was originally intended for project teams, but we decided to make it available to a broader internal audience. I had to present it to more than 50 people.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_socgen_challenge">During the presentation, stakeholders questioned the logic of the metrics and the origin of the underlying data.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_socgen_approach">Because I had clarified the requirements and mapped the data sources before building the dashboard, I could explain the transformations, reporting logic and provenance with confidence.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_socgen_outcome">The presentation was well received, and the broader audience could understand and use the reporting solution.</p></div></div></details></article><article class="exp-card" id="experience-fontys">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">02</span> / <span data-t="expInternTag">INTERNSHIP</span></span><span class="exp-period" data-t="exp_fontys_period">SEP 2020 – FEB 2021</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Fontys University</span><h3 data-t="exp_fontys_role">Data Driven Business Lab</h3></div><span class="exp-location" data-t="expLocation0">⌁ Eindhoven · Netherlands</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_fontys_context">An applied consulting-style university module: six local and international students worked together using Agile practices, delivering an infrastructure-monitoring project for Copaco and a process-mining study at Fontys.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_fontys_mission0">Worked in a six-person, multicultural team organized around Agile ways of working and a consulting-style project approach.</li><li data-t="exp_fontys_mission1">Explored and compared technical options for a health-check dashboard covering Copaco’s hardware and software infrastructure.</li><li data-t="exp_fontys_mission2">Installed and configured Filebeat and Metricbeat on application servers to collect monitoring data.</li><li data-t="exp_fontys_mission3">Built Kibana visualizations and a shared dashboard with the ELK Stack.</li><li data-t="exp_fontys_mission4">Contributed to a process-mining analysis of staff expense-reimbursement workflows and reported the findings.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Agile</span><span class="exp-pill">ELK Stack</span><span class="exp-pill">Kibana</span><span class="exp-pill">Filebeat</span><span class="exp-pill">Metricbeat</span><span class="exp-pill" data-t="techTerm_2">Dashboarding</span><span class="exp-pill">Process Mining</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_fontys_casetitle">Creating a shared ELK workspace for a six-person team</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_fontys_casecontext">Our six-person team was building a monitoring dashboard for Copaco, and everyone needed access to the same tools and configuration.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_fontys_challenge">Without a common environment, collaborating on dashboard configuration and design would have been difficult.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_fontys_approach">With support from our module supervisor and the university’s internal tools, I set up a collaborative cloud environment hosting our ELK Stack, so the team could work together on the dashboard.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_fontys_outcome">We had a shared development space that supported team collaboration on the monitoring dashboard.</p></div></div></details></article><article class="exp-card" id="experience-albioma">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">03</span> / <span data-t="expInternTag">INTERNSHIP</span></span><span class="exp-period" data-t="exp_albioma_period">FEB – JUL 2020</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Albioma</span><h3 data-t="exp_albioma_role">Industrial Data Modeling &amp; Analytics</h3></div><span class="exp-location" data-t="expLocation1">⌁ Paris · France / Guadeloupe project</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_albioma_context">I supported a performance-monitoring initiative for the Le Moule thermal power plant in Guadeloupe, translating operational needs into an internal data and reporting solution.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_albioma_mission0">Analyzed business and industrial needs and prepared functional requirements for the future solution.</li><li data-t="exp_albioma_mission1">Identified data sources and key performance indicators used to monitor plant operations.</li><li data-t="exp_albioma_mission2">Designed the underlying data model and an Access database to structure collected information.</li><li data-t="exp_albioma_mission3">Developed reporting and automation components with Excel, VBA and VBScript.</li><li data-t="exp_albioma_mission4">Prepared user documentation to help with deployment and ongoing maintenance.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Microsoft Access</span><span class="exp-pill">Excel</span><span class="exp-pill">VBA</span><span class="exp-pill">VBScript</span><span class="exp-pill" data-t="techTerm_0">Data modelling</span><span class="exp-pill" data-t="techTerm_13">Functional specifications</span><span class="exp-pill" data-t="techTerm_14">Reporting</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_albioma_casetitle">Building a solution despite COVID-19 restrictions</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_albioma_casecontext">The first COVID-19 lockdown began during my internship. I could no longer visit the industrial site or meet the operating teams in person.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_albioma_challenge">The plant staff were managing their daily operations under strict restrictions and had little time for interviews; I could not obtain every data-source detail immediately.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_albioma_approach">I identified the right contacts and kept discussions focused. Rather than waiting, I began building the common foundations — an Access database and data model — while gathering the missing information progressively.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_albioma_outcome">Once the remaining data details were available, I completed the development without having postponed the entire project.</p></div></div></details></article></div></div></div></div></article>
+      <article class="chapter" id="professional-experience"><div class="chapter-head"><button class="chapter-toggle" aria-expanded="false" type="button"><span class="chapter-date">2022 — 2026</span><span class="chapter-text"><span class="chapter-index" data-t="chapter3Index">CHAPTER 03 / THE FIELD</span><h2 class="chapter-name" data-t="chapter3">The rise of a digital knight.</h2><span class="chapter-caption" data-t="chapter3Sub">Professional experiences · Engineering in action</span></span><span class="chapter-icon">+</span></button></div><div class="chapter-content"><div class="chapter-content-inner"><div class="chapter-detail experience-chapter"><p class="experience-chapter-intro" data-t="new_chapter3Desc">From IT budget reporting to critical banking production and enterprise transformation, these roles taught me how to connect technical work to business outcomes.</p><div class="experience-grid"><article class="exp-card" id="experience-lendys">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">01</span> / <span data-t="expProfTag">PROFESSIONAL</span></span><span class="exp-period" data-t="exp_lendys_period">FEB 2025 – MAR 2026</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Lendys</span><h3 data-t="exp_lendys_role">Finance &amp; Digital Transformation Consultant</h3></div><span class="exp-location">⌁ Paris · France</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_lendys_context">I supported Finance and Procurement teams during the post-deployment phase of SAP Ariba, bridging business users, technical teams and the wider enterprise ecosystem.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_lendys_mission0">Provided application support for SAP Ariba and helped users resolve procurement and finance-related issues.</li><li data-t="exp_lendys_mission1">Participated in regular product-improvement meetings, bringing forward recurring blockers and suggestions identified through support tickets.</li><li data-t="exp_lendys_mission2">Worked with business and IT stakeholders to clarify requirements and support process and integration improvements.</li><li data-t="exp_lendys_mission3">Contributed internally to the consultancy by building a Power BI dashboard that automated sales-performance reporting.</li><li data-t="exp_lendys_mission4">Delivered training for fellow consultants on Python development and how AI is reshaping developers’ workflows.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">SAP Ariba</span><span class="exp-pill" data-t="techTerm_3">ERP Integration</span><span class="exp-pill">Python</span><span class="exp-pill">Selenium</span><span class="exp-pill">Power BI</span><span class="exp-pill" data-t="techTerm_4">Continuous Improvement</span><span class="exp-pill" data-t="techTerm_5">Consulting</span><span class="exp-pill" data-t="techTerm_6">Training</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_lendys_casetitle">Automating user access updates without an API</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_lendys_casecontext">Adding, changing or removing user access on the platform was a manual task and generated a large number of support tickets. Requests were first submitted through an internal access tool, then sent to our team to apply on the platform.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_lendys_challenge">The platform did not expose an API for these updates, so the support team had to repeat the same browser-based actions.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_lendys_approach">We developed a Python/Selenium script to upload user changes by reproducing the steps of the existing browser workflow, without requiring a dedicated API.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_lendys_outcome">The process required fewer repetitive manual actions and simplified the handling of routine access changes.</p></div></div></details></article><article class="exp-card" id="experience-cacib">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">02</span> / <span data-t="expProfTag">PROFESSIONAL</span></span><span class="exp-period" data-t="exp_cacib_period">OCT 2022 – OCT 2024</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Crédit Agricole CIB</span><h3 data-t="exp_cacib_role">Application Production Engineer — IT</h3></div><span class="exp-location" data-t="expLocation2">⌁ Singapore</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_cacib_context">For two years, I supported critical transaction-banking applications in a multicultural production environment, developing an end-to-end understanding of application services, infrastructure and the data flows connecting them.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_cacib_mission0">Monitored application health and scheduled processing, including critical batch operations with Control-M.</li><li data-t="exp_cacib_mission1">Managed and investigated incidents, user requests and production issues, working through logs and technical dependencies.</li><li data-t="exp_cacib_mission2">Worked with application, development, systems, database and network teams to identify root causes and restore service.</li><li data-t="exp_cacib_mission3">Contributed to change management, releases, CAB coordination and disaster recovery exercises.</li><li data-t="exp_cacib_mission4">Automated recurring operational activities using scripting and infrastructure automation tools.</li><li data-t="exp_cacib_mission5">Collaborated directly with international business stakeholders and tracked operational continuity and service expectations.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Linux</span><span class="exp-pill">Python</span><span class="exp-pill">SQL</span><span class="exp-pill">PowerShell</span><span class="exp-pill">Ansible</span><span class="exp-pill">Docker</span><span class="exp-pill">Kubernetes</span><span class="exp-pill">Control-M</span><span class="exp-pill">APIs</span><span class="exp-pill" data-t="techTerm_7">ITIL / Incident Management</span><span class="exp-pill">DRP</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_cacib_casetitle">Coordinating disaster recovery during a data center incident</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_cacib_casecontext">A fire at a data center made servers unavailable; some applications could fail over automatically, others needed coordinated manual recovery.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_cacib_challenge">Restore banking applications within their Recovery Time Objectives while aligning technical interventions and business validation.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_cacib_approach">I worked with the team to keep recovery procedures current, coordinate actions in my application scope, follow restarts and configuration steps, and maintain vigilance over subsequent batches.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_cacib_outcome">As a team, we met the RTO for every application in our recovery scope.</p></div></div></details></article><article class="exp-card" id="experience-bnp">
+ <div class="exp-top"><div class="exp-overline"><span><span class="exp-number">03</span> / <span data-t="expProfTag">PROFESSIONAL</span></span><span class="exp-period" data-t="exp_bnp_period">JAN – SEP 2022</span></div>
+  <div class="exp-identity"><div><span class="exp-company">Thémis Conseil / BNP Paribas</span><h3 data-t="exp_bnp_role">Digital Tools Manager — IT Budget Governance</h3></div><span class="exp-location">⌁ Paris · France</span></div></div>
+ <div class="exp-body"><p class="exp-context" data-t="exp_bnp_context">I was responsible for the digital tools used by our team to collect, transform and analyze IT budget data for Compliance, working with Finance, IT and international stakeholders.</p>
+  <div class="exp-section-label" data-t="expMissionLabel">WHAT I DID</div><ul class="exp-missions"><li data-t="exp_bnp_mission0">Managed and improved the digital tools supporting the IT budget governance process.</li><li data-t="exp_bnp_mission1">Built Excel/VBA automations to transform collection workbooks into structured files ready for ERP data ingestion.</li><li data-t="exp_bnp_mission2">Developed Tableau dashboards to support financial analyses and management reporting.</li><li data-t="exp_bnp_mission3">Participated directly in international budget data-collection campaigns and stakeholder follow-up.</li><li data-t="exp_bnp_mission4">Produced financial analyses of budget evolution and worked with teams to improve the quality of incoming information.</li></ul>
+  <div class="exp-section-label" data-t="expTechLabel">TOOLS &amp; TECHNOLOGIES</div><div class="exp-tech"><span class="exp-pill">Excel</span><span class="exp-pill">VBA</span><span class="exp-pill">Tableau</span><span class="exp-pill" data-t="techTerm_8">ERP Data Flows</span><span class="exp-pill" data-t="techTerm_9">Data Quality</span><span class="exp-pill" data-t="techTerm_10">Budget Analysis</span><span class="exp-pill" data-t="techTerm_11">IT Governance</span><span class="exp-pill" data-t="techTerm_12">Stakeholder Management</span></div></div>
+ <details class="exp-case"><summary><span class="exp-cta"><span class="exp-cta-icon">↗</span><span data-t="expMore">Explore a real situation &amp; how I handled it</span></span><span class="exp-open-icon">+</span></summary>
+  <div class="exp-case-inner"><span class="case-kicker" data-t="expCaseLabel">REAL-WORLD SITUATION</span><h4 data-t="exp_bnp_casetitle">Making international data collection clearer on the first try</h4>
+   <div class="case-parts"><section class="case-part"><span class="case-label" data-t="expContextLabel">CONTEXT</span><p data-t="exp_bnp_casecontext">During international IT budget collection campaigns, some contributors misunderstood what information was required in the Excel templates.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expChallengeLabel">CHALLENGE</span><p data-t="exp_bnp_challenge">Data-quality issues used to require several back-and-forth exchanges before the team received usable files.</p></section>
+    <section class="case-part"><span class="case-label" data-t="expApproachLabel">MY APPROACH</span><p data-t="exp_bnp_approach">Using Excel and VBA, I added clear visual guidance to the collection files, explaining which data was expected and exactly where it should be entered.</p></section></div>
+   <div class="case-result"><span class="case-label" data-t="expOutcomeLabel">OUTCOME</span><p data-t="exp_bnp_outcome">For that collection, the team received the required data in the first exchange, avoiding the repeated clarification rounds seen previously.</p></div></div></details></article></div></div></div></div></article>
+      <article class="chapter"><div class="chapter-head"><button class="chapter-toggle" aria-expanded="false" type="button"><span class="chapter-date">2026 — ∞</span><span class="chapter-text"><span class="chapter-index" data-t="chapter4Index">CHAPTER 04 / THE HORIZON</span><h2 class="chapter-name" data-t="chapter4">The journey is still unfolding.</h2><span class="chapter-caption" data-t="chapter4Sub">My vision · Where engineering goes next</span></span><span class="chapter-icon">+</span></button></div><div class="chapter-content"><div class="chapter-content-inner"><div class="vision-section">
+ <div class="vision-intro"><div class="vision-kicker"><span class="vision-pulse"></span><span data-t="visionKicker">THE NEXT CHAPTER IS BEING WRITTEN</span></div>
+  <h3 data-t-html="visionHeading">Early in my career.<br><span>Ready to go deeper.</span></h3>
+  <p class="vision-lead" data-t="visionLead">I'm still at the beginning of my career, but I've already worked with complex information systems and experienced both technical operations and business-facing delivery. I'm looking for a meaningful long-term project where I can invest myself fully and keep growing.</p>
+  <p class="vision-ambition" data-t="chapter4Desc">My ambition is to keep building at the intersection of intelligent automation, data products and reliable infrastructure. I'm drawn to international teams, especially in APAC, and to work where technical depth creates tangible value.</p>
+ </div>
+ <div class="vision-track" aria-label="My professional direction"><div class="vision-track-line" aria-hidden="true"></div>
+  <div class="vision-step"><span class="vision-step-index">01</span><div><span class="vision-step-tag" data-t="visionStep1Tag">THE CHALLENGE</span><h4 data-t="visionStep1Title">Support &amp; integrate complex software</h4><p data-t="visionStep1Desc">I want to work close to the technical core of a product: supporting a sophisticated application, understanding its architecture and taking part in its integration and evolution.</p></div></div>
+  <div class="vision-step"><span class="vision-step-index">02</span><div><span class="vision-step-tag" data-t="visionStep2Tag">THE SWEET SPOT</span><h4 data-t="visionStep2Title">Systems, data flows &amp; people</h4><p data-t="visionStep2Desc">I thrive when the role is deeply technical but remains connected to business users — especially where applications exchange data and technical problems have concrete operational impact.</p></div></div>
+  <div class="vision-step"><span class="vision-step-index">03</span><div><span class="vision-step-tag" data-t="visionStep3Tag">THE HORIZON</span><h4 data-t="visionStep3Title">Commit, grow, go international</h4><p data-t="visionStep3Desc">I'm looking for a challenge I can contribute to over the long term, ideally with an international team and opportunities in APAC.</p></div></div>
+ </div></div></div></div></article>
+    </div>
+    <div class="projects-heading"><div><div class="eyebrow" data-t="selectedKicker">SELECTED BUILDS & IDEAS</div><h2 data-t-html="projectsTitle">Turning curiosity<br>into <span class="accent">something real.</span></h2></div><p data-t="projectIntro">Personal projects let me explore what matters to me — and put ideas to the test outside of a job description.</p></div>
+    <div class="project-grid project-grid-focused">
+      <article class="project project-feature" aria-labelledby="surfProjectTitle">
+        <div class="project-art surf-project-art" aria-hidden="true">
+          <div class="art-wave"></div>
+          <svg class="surf-chart" viewBox="0 0 340 270" preserveAspectRatio="xMidYMid meet" focusable="false">
+            <defs><linearGradient id="waveGlow" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#6ea884"/><stop offset="1" stop-color="#cbff75"/></linearGradient></defs>
+            <path d="M-10 181 C 38 181, 49 90, 106 112 S 160 215, 219 153 S 292 52, 355 92" fill="none" stroke="url(#waveGlow)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M-10 214 C 38 214, 67 134, 110 146 S 178 248, 229 185 S 308 96, 355 125" fill="none" stroke="#cbff75" stroke-opacity=".28" stroke-width="1.5"/>
+            <path d="M-10 245 C 38 245, 80 178, 130 183 S 188 258, 247 224 S 310 167, 355 160" fill="none" stroke="#8fb6a7" stroke-opacity=".24" stroke-width="1.5"/>
+            <g fill="#cbff75"><circle cx="106" cy="112" r="5"/><circle cx="219" cy="153" r="5"/><circle cx="292" cy="75" r="4"/></g>
+          </svg>
+          <div class="surf-art-caption" data-t-html="surfCaption">PYTHON · SQL<br>RAW DATA → LIVE DASHBOARD</div>
+        </div>
+        <div class="project-body">
+          <span class="meta" data-t="surfMeta">01 / FEATURED BUILD</span>
+          <h3 id="surfProjectTitle">Surf Analytics Platform</h3>
+          <p class="surf-purpose" data-t="surfPurpose">One goal: prove I can build and ship an end-to-end application.</p>
+          <p data-t="surfDesc">I built Surf Analytics to show what I can do with Python and SQL — and that I can turn an idea into a working application, even with a €0 software budget. I designed the ingestion pipeline, modeled the data and built a dashboard to explore surf conditions across multiple spots.</p>
+          <div class="project-tech" aria-label="Technologies"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>dbt</span><span>Airflow</span><span>Streamlit</span><span>Docker</span><span>AWS</span></div>
+          <div class="project-actions"><a href="https://github.com/romain-ollivier/Surf_Project" target="_blank" rel="noopener noreferrer" data-t="viewCode">EXPLORE THE CODE ↗</a></div>
+        </div>
+      </article>
+      <aside class="project project-upcoming" aria-labelledby="upcomingTitle">
+        <div class="coming-art" aria-hidden="true"><div class="coming-ring"></div><span>+</span></div>
+        <div class="project-body"><span class="meta" data-t="upcomingMeta">WHAT'S NEXT / WORK IN PROGRESS</span>
+          <h3 id="upcomingTitle" data-t="upcomingTitle">More projects to come.</h3>
+          <p data-t="upcomingDesc">Surf Analytics is just the beginning. I'm exploring new ideas to keep learning and showcase more of what I can build. I'll add future projects here as they become ready to share.</p>
+          <span class="upcoming-footer" data-t="upcomingFooter">THIS PORTFOLIO IS GROWING ↗</span>
+        </div>
+      </aside>
+    </div>
+    </div>
+  </section>
+<section class="view about-page" id="view-about" aria-labelledby="aboutTitle">
+  <div class="shell about-intro">
+    <div class="eyebrow" data-t="aboutEyebrow">GET TO KNOW ME / BEYOND THE CV</div>
+    <h1 id="aboutTitle" data-t-html="aboutTitle">What keeps me <span class="accent">curious.</span></h1>
+    <p data-t="aboutDesc">Two passions. Different worlds. One constant desire to explore.</p>
+  </div>
+  <div class="split split-story" id="split" aria-label="Two sides of what drives me">
+    <article class="split-panel ai-panel" aria-labelledby="aiHeading">
+      <img class="panel-art" src="assets/innovations-ai.webp" alt="" decoding="async" fetchpriority="high">
+      <div class="panel-copy">
+        <span class="panel-kicker" data-t="aiKicker">01 / THE DIGITAL MIND</span>
+        <h2 id="aiHeading" data-t="aiTitlePlain">Innovations &amp; AI</h2>
+        <p class="panel-strap" data-t="aiDetailTitle">A curiosity shaped by technology.</p>
+        <p class="panel-story" data-t="aiDetailText">I grew up in the 21st century, watching technology constantly reshape the world around me. Science fiction, the internet and video games were part of my life from an early age; they sparked the curiosity that eventually led me to study digital engineering. That curiosity is still what drives me. I follow new technologies closely and use AI tools every day, both to build things and to learn. What excites me most about AI is how it makes knowledge more accessible and lowers the barrier to exploring new subjects. Today, I&#x27;m drawn to companies with proven technologies that give people room to experiment and build new systems, within a solid and supportive framework.</p>
+      </div>
+    </article>
+    <article class="split-panel travel-panel" aria-labelledby="travelHeading">
+      <img class="panel-art" src="assets/travel-asia.webp" alt="" decoding="async" fetchpriority="high">
+      <div class="panel-copy">
+        <span class="panel-kicker" data-t="travelKicker">02 / THE WIDER WORLD</span>
+        <h2 id="travelHeading" data-t="travelTitlePlain">Travel &amp; Asia</h2>
+        <p class="panel-strap" data-t="travelDetailTitle">Curiosity without borders.</p>
+        <p class="panel-story" data-t="travelDetailText">I&#x27;ve always been curious about the vast world around us. Travel has been central to my life: meeting new people, discovering new places and seeing things from different perspectives gives me energy and a deeper sense of purpose. Living and working in Singapore confirmed that international environments are where I feel most at home and do my best work. Through the people I&#x27;ve met and the places I&#x27;ve explored, I&#x27;ve developed a strong connection to Asia. My ambition is to return to the APAC region, either through a role based there or through a France-based position with the flexibility to spend meaningful periods working remotely from Asia.</p>
+      </div>
+    </article>
+  </div>
+</section>
+  </main>
+  <footer class="footer"><span data-t="footerCopyright">© 2026 ROMAIN OLLIVIER · BUILT TO KEEP EVOLVING</span><div><a href="mailto:romain.r.ollivier@gmail.com" aria-label="Send an email to romain.r.ollivier@gmail.com" data-t="footerContact">EMAIL ↗</a><a href="tel:+33666746406" aria-label="Call +33 6 66 74 64 06">+33 6 66 74 64 06 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/romain-ollivier">GITHUB ↗</a></div></footer>
+</div>
+<script src="js/translations.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

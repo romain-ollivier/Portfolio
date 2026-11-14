@@ -1,0 +1,10 @@
+{
+  "name": "romain-ollivier-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bilingual interactive portfolio, no framework required",
+  "scripts": {
+    "check": "node scripts/check.mjs && node --check js/app.js && node --check js/translations.js",
+    "dev": "python3 -m http.server 8000"
+  }
+}
