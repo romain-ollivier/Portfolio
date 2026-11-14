@@ -1,27 +1,19 @@
-# Portfolio
+# Romain Ollivier — Interactive Portfolio
 
-## Présentation
+Bilingual static portfolio built with HTML, CSS, and JavaScript.
 
-Ce portfolio présente mon parcours d’ingénieur digital et les compétences que j’ai développées au cours de mes expériences dans les environnements bancaires et du conseil.
+## Structure
 
-L’objectif est de donner une vision plus complète de mon profil qu’un CV traditionnel, en présentant à la fois mes domaines d’expertise, mes méthodes de travail, les outils que je maîtrise et plusieurs projets auxquels j’ai contribué.
+- `index.html` holds the page structure and metadata.
+- `css/` holds the stylesheets.
+- `js/` holds the interactions and English and French translations.
+- `assets/` holds the images and favicon.
 
-Le site met également en avant mon approche : comprendre les enjeux métiers, les traduire en solutions techniques, coordonner les différents interlocuteurs et accompagner les solutions jusqu’à leur mise en production et leur amélioration continue.
+## Local development
 
-## Technologies
+With Node.js and npm, run `npm run dev` from the repository root and open `http://localhost:8000/`.
+Run `npm run check` to verify asset references, translations, and JavaScript syntax.
 
-Le site est développé en Python avec le framework Flask. Il utilise des templates HTML, du CSS et des scripts JavaScript, avec un système de traduction français/anglais.
+## Hosting
 
-------------------------------------------------------------------------------------------------
-
-## English Version
-
-This portfolio presents my background as a Digital Engineer and the skills I have developed through my experience in banking and consulting environments.
-
-Its purpose is to provide a more complete view of my profile than a traditional resume by presenting my areas of expertise, working methods, technical skills, and several projects I have contributed to.
-
-The website also highlights my approach: understanding business challenges, translating them into technical solutions, coordinating with the various stakeholders, and supporting solutions through production and continuous improvement.
-
-## Technologies
-
-The website is built with Python and the Flask framework. It uses HTML templates, CSS, and JavaScript, with a French/English translation system.
+Serve the repository root as a static site. The entry point is `index.html` and no build step is required.

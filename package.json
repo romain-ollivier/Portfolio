@@ -5,6 +5,6 @@
   "description": "Bilingual interactive portfolio, no framework required",
   "scripts": {
     "check": "node scripts/check.mjs && node --check js/app.js && node --check js/translations.js",
-    "dev": "python3 -m http.server 8000"
+    "dev": "npx --yes serve@14.2.5 . --listen 8000"
   }
 }
