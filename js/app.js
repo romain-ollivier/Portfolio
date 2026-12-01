@@ -1,43 +1,11 @@
-/* Application interactions: intro, navigation, translation, radar, case studies. */
+/* Application interactions: navigation, translation, radar, case studies. */
 (() => {
 'use strict';
 const T = window.PortfolioLocales;
 if (!T?.en || !T?.fr) throw new Error('Translations not loaded');
 let lang='en';try{lang=localStorage.getItem('ro-lang')||'en'}catch(e){}if(!T[lang])lang='en';
-let introTimer=null, zoomTimer=null, revealTimer=null, done=false;const intro=document.getElementById('intro');
 function translate(){document.documentElement.lang=lang;const t=T[lang];document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(t[k]!==undefined)el.textContent=t[k]});document.querySelectorAll('[data-t-html]').forEach(el=>{const k=el.dataset.tHtml;if(t[k]!==undefined)el.innerHTML=t[k]});document.getElementById('lang').innerHTML=lang==='en'?'<strong>EN</strong> / FR':'EN / <strong>FR</strong>';updateSystem();}
 function showPage(p,scroll=true){if(!['home','journey','about'].includes(p))p='home';document.querySelectorAll('.view').forEach(el=>el.classList.toggle('active',el.id==='view-'+p));document.querySelectorAll('[data-page-link]').forEach(el=>el.classList.toggle('active',el.dataset.pageLink===p));if(scroll)window.scrollTo({top:0,behavior:'instant'});if(location.hash!=='#'+p)history.replaceState(null,'','#'+p)}
-function enterIntro(){
-  if(done)return;
-  done=true;clearTimeout(introTimer);
-  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const frame=document.getElementById('monitorWrap');
-  const screen=frame.querySelector('.screen');
-  const f=frame.getBoundingClientRect();
-  const s=screen.getBoundingClientRect();
-  const centerX=f.left+f.width/2,centerY=f.top+f.height/2;
-  // Move the exact center of the photographed screen to the viewport center.
-  const zoom=Math.max((innerWidth+40)/s.width,(innerHeight+40)/s.height)*1.04;
-  frame.style.setProperty('--zoom-scale',zoom.toFixed(4));
-  frame.style.setProperty('--zoom-x',((innerWidth/2-centerX)-zoom*(s.left+s.width/2-centerX)).toFixed(2)+'px');
-  frame.style.setProperty('--zoom-y',((innerHeight/2-centerY)-zoom*(s.top+s.height/2-centerY)).toFixed(2)+'px');
-  if(reduced){document.body.classList.add('entered');intro.classList.add('top-out');intro.setAttribute('aria-hidden','true');return}
-  requestAnimationFrame(()=>requestAnimationFrame(()=>intro.classList.add('zooming')));
-  // Allow the complete camera movement before fading out the intro.
-  revealTimer=setTimeout(()=>document.body.classList.add('entered'),1170);
-  zoomTimer=setTimeout(()=>{intro.classList.add('top-out');intro.setAttribute('aria-hidden','true')},1590);
-}
-function restartIntro(){
-  intro.classList.add('resetting');
-  clearTimeout(introTimer);clearTimeout(zoomTimer);clearTimeout(revealTimer);
-  done=false;document.body.classList.remove('entered');intro.classList.remove('top-out','zooming');intro.removeAttribute('aria-hidden');
-  document.getElementById('monitorWrap').style.removeProperty('--zoom-scale');
-  document.getElementById('monitorWrap').style.removeProperty('--zoom-x');
-  document.getElementById('monitorWrap').style.removeProperty('--zoom-y');
-  setTimeout(()=>intro.classList.remove('resetting'),80);
-  introTimer=setTimeout(enterIntro,4800);
-}
-document.getElementById('enter').addEventListener('click',enterIntro);document.getElementById('replay').addEventListener('click',restartIntro);
 document.getElementById('lang').addEventListener('click',()=>{lang=lang==='en'?'fr':'en';try{localStorage.setItem('ro-lang',lang)}catch(e){}translate()});
 document.querySelectorAll('[data-page-link]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();showPage(el.dataset.pageLink)}));
 window.addEventListener('hashchange',()=>showPage(location.hash.slice(1)||'home'));
@@ -84,5 +52,5 @@ document.querySelectorAll('.exp-card').forEach(card=>card.addEventListener('clic
  const details=card.querySelector('.exp-case');if(details)details.open=!details.open;
 }));
 
-translate();showPage(location.hash.slice(1)||'home',false);const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;introTimer=setTimeout(enterIntro,reduced?500:4800);
+translate();showPage(location.hash.slice(1)||'home',false);
 })();
